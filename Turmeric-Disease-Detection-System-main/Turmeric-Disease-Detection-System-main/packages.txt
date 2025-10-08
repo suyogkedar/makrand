@@ -1,0 +1,3 @@
+# System packages for Streamlit Cloud (Ubuntu-based)
+libgl1
+libglib2.0-0

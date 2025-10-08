@@ -1,0 +1,26 @@
+{
+  "dataset_path": "E:\\turmeric_dataset",
+  "total_classes": 5,
+  "class_names": [
+    "Bacterial_Wilt",
+    "Healthy",
+    "Leaf_Blotch",
+    "Leaf_Spot",
+    "Rhizome_Rot"
+  ],
+  "total_images": 1000,
+  "images_per_class": {
+    "Bacterial_Wilt": 200,
+    "Healthy": 200,
+    "Leaf_Blotch": 200,
+    "Leaf_Spot": 200,
+    "Rhizome_Rot": 200
+  },
+  "is_balanced": true,
+  "image_properties": {
+    "avg_width": 224.0,
+    "avg_height": 224.0,
+    "avg_size_kb": 34.8984140625,
+    "avg_aspect_ratio": 1.0
+  }
+}

@@ -1,0 +1,9 @@
+# Minimal runtime deps for local Streamlit app on Python 3.13
+tensorflow==2.20.0
+numpy>=1.26,<2.1
+pillow>=10,<11
+streamlit>=1.25,<1.37
+plotly>=5.15,<5.20
+
+# Optional but used in UI
+opencv-python-headless>=4.8,<4.10

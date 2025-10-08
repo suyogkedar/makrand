@@ -1,0 +1,62 @@
+{
+  "timestamp": "2025-08-07T21:27:44.863573",
+  "model_architecture": "MobileNetV2 + Custom Head",
+  "image_size": [
+    224,
+    224
+  ],
+  "batch_size": 32,
+  "class_names": [
+    "Bacterial_Wilt",
+    "Healthy",
+    "Leaf_Blotch",
+    "Leaf_Spot",
+    "Rhizome_Rot"
+  ],
+  "classification_report": {
+    "Bacterial_Wilt": {
+      "precision": 0.5606060606060606,
+      "recall": 0.9024390243902439,
+      "f1-score": 0.6915887850467289,
+      "support": 41.0
+    },
+    "Healthy": {
+      "precision": 0.9047619047619048,
+      "recall": 1.0,
+      "f1-score": 0.9500000000000001,
+      "support": 38.0
+    },
+    "Leaf_Blotch": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 44.0
+    },
+    "Leaf_Spot": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 43.0
+    },
+    "Rhizome_Rot": {
+      "precision": 1.0,
+      "recall": 0.14705882352941177,
+      "f1-score": 0.25641025641025644,
+      "support": 34.0
+    },
+    "accuracy": 0.835,
+    "macro avg": {
+      "precision": 0.8930735930735931,
+      "recall": 0.8098995695839312,
+      "f1-score": 0.7795998082913971,
+      "support": 200.0
+    },
+    "weighted avg": {
+      "precision": 0.8918290043290042,
+      "recall": 0.835,
+      "f1-score": 0.8008654445243231,
+      "support": 200.0
+    }
+  },
+  "total_epochs": 30
+}
